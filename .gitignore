@@ -17,3 +17,10 @@ runtime/*
 *.stTheme.cache
 *.sublime-workspace
 *.sublime-project
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
